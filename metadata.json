@@ -1,0 +1,6 @@
+{
+  "name": "Breathe — Air Quality Index",
+  "description": "Real-time air quality index, pollutant levels, 24-hour forecast, health precautions, and home screen widget powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
